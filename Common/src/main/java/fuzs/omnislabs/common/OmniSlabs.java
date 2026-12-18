@@ -4,6 +4,7 @@ import fuzs.omnislabs.common.config.ClientConfig;
 import fuzs.omnislabs.common.config.ServerConfig;
 import fuzs.omnislabs.common.handler.BlockConversionHandler;
 import fuzs.omnislabs.common.init.ModRegistry;
+import fuzs.omnislabs.common.init.ModTags;
 import fuzs.omnislabs.common.network.client.ServerboundHitVectorMessage;
 import fuzs.omnislabs.common.network.client.ServerboundSlabPlacementMessage;
 import fuzs.omnislabs.common.services.CommonAbstractions;
@@ -47,10 +48,10 @@ public class OmniSlabs implements ModConstructor {
                 .register(BlockConversionHandler.onRegistryEntryAdded(BLOCK_PREDICATE,
                         CommonAbstractions.INSTANCE::createSlabBlock,
                         MOD_ID));
-        PlayerInteractEvents.USE_BLOCK.register(BlockConversionHandler.onUseBlock(ModRegistry.UNALTERED_SLABS_BLOCK_TAG,
+        PlayerInteractEvents.USE_BLOCK.register(BlockConversionHandler.onUseBlock(ModTags.Blocks.UNALTERED_SLABS_BLOCK_TAG,
                 () -> CONFIG.get(ServerConfig.class).enableBlockConversionInteraction));
         ServerResourcesLoadCallback.EVENT.register(EventPhase.FIRST,
-                BlockConversionHandler.onServerResourcesLoad(ModRegistry.UNALTERED_SLABS_BLOCK_TAG,
+                BlockConversionHandler.onServerResourcesLoad(ModTags.Blocks.UNALTERED_SLABS_BLOCK_TAG,
                         BLOCK_PREDICATE)::accept);
     }
 

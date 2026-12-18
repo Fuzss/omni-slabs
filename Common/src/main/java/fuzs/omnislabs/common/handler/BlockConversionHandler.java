@@ -16,7 +16,6 @@ import net.minecraft.core.RegistryAccess;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.server.ReloadableServerResources;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -112,8 +111,8 @@ public class BlockConversionHandler {
         };
     }
 
-    public static BiConsumer<ReloadableServerResources, RegistryAccess> onServerResourcesLoad(TagKey<Block> unalteredBlocks, Predicate<Block> filter) {
-        return (ReloadableServerResources serverResources, RegistryAccess registries) -> {
+    public static Consumer<RegistryAccess> onServerResourcesLoad(TagKey<Block> unalteredBlocks, Predicate<Block> filter) {
+        return (RegistryAccess registries) -> {
             onTagsUpdated(unalteredBlocks, filter);
         };
     }

@@ -33,6 +33,7 @@ public class ModModelProvider extends AbstractModelProvider {
     @Override
     public void addBlockModels(BlockModelGenerators blockModelGenerators) {
         this.createOmniSlabWithOriginal(Blocks.SMOOTH_STONE_SLAB, Blocks.SMOOTH_STONE, blockModelGenerators);
+        this.createOmniSlabWithOriginal(Blocks.POLISHED_CALCITE_SLAB, Blocks.POLISHED_CALCITE, blockModelGenerators);
     }
 
     public final void createOmniSlabWithOriginal(Block originalBlock, Block baseBlock, BlockModelGenerators blockModelGenerators) {

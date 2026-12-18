@@ -1,6 +1,6 @@
 package fuzs.omnislabs.common.data.tags;
 
-import fuzs.omnislabs.common.init.ModRegistry;
+import fuzs.omnislabs.common.init.ModTags;
 import fuzs.puzzleslib.common.api.data.v3.core.DataProviderContext;
 import fuzs.puzzleslib.common.api.data.v3.tags.AbstractTagsProvider;
 import net.minecraft.core.HolderLookup;
@@ -15,6 +15,6 @@ public class ModBlockTagsProvider extends AbstractTagsProvider<Block> {
 
     @Override
     public void addTags(HolderLookup.Provider provider) {
-        this.tag(ModRegistry.UNALTERED_SLABS_BLOCK_TAG);
+        this.tag(ModTags.Blocks.UNALTERED_SLABS_BLOCK_TAG);
     }
 }
