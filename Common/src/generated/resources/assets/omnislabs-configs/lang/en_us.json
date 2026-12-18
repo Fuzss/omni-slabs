@@ -1,0 +1,19 @@
+{
+  "omnislabs.configuration.option.omnislabs.client.toml.precise_destruction": "Precise Destruction",
+  "omnislabs.configuration.option.omnislabs.client.toml.precise_destruction.button": "Edit",
+  "omnislabs.configuration.option.omnislabs.client.toml.precise_destruction.tooltip": "§eTrigger method for precise slab destruction, allows breaking individual slabs in a single block.§r\n§6Default Value: WHILE_NOT_CROUCHING§r\n§eAllowed Values: NEVER, WHILE_CROUCHING, WHILE_NOT_CROUCHING, ALWAYS§r",
+  "omnislabs.configuration.option.omnislabs.client.toml.precise_placement": "Precise Placement",
+  "omnislabs.configuration.option.omnislabs.client.toml.precise_placement.button": "Edit",
+  "omnislabs.configuration.option.omnislabs.client.toml.precise_placement.tooltip": "§eTrigger method for precise slab placement, allows placing slabs in all possible orientations.§r\n§6Default Value: WHILE_CROUCHING§r\n§eAllowed Values: NEVER, WHILE_CROUCHING, WHILE_NOT_CROUCHING, ALWAYS§r",
+  "omnislabs.configuration.option.omnislabs.server.toml.copy_neighbor_slab_orientation": "Copy Neighbor Slab Orientation",
+  "omnislabs.configuration.option.omnislabs.server.toml.copy_neighbor_slab_orientation.button": "Edit",
+  "omnislabs.configuration.option.omnislabs.server.toml.copy_neighbor_slab_orientation.tooltip": "§eWhen a slab block is placed against another non-double slab block usual placement behavior is bypassed and instead the orientation of the other slab is copied.§r\n§6Default Value: true§r",
+  "omnislabs.configuration.option.omnislabs.server.toml.enable_block_conversion_interaction": "Enable Block Conversion Interaction",
+  "omnislabs.configuration.option.omnislabs.server.toml.enable_block_conversion_interaction.button": "Edit",
+  "omnislabs.configuration.option.omnislabs.server.toml.enable_block_conversion_interaction.tooltip": "§eThis mod replaces all original slab blocks with a custom implementation. Slabs placed in the world can be converted or reverted via sneak+right-clicking with an empty hand.§r\n§6Default Value: true§r",
+  "omnislabs.configuration.section.omnislabs.client.toml": "%s Client Settings",
+  "omnislabs.configuration.section.omnislabs.client.toml.title": "%s Client Configuration",
+  "omnislabs.configuration.section.omnislabs.server.toml": "%s Server Settings",
+  "omnislabs.configuration.section.omnislabs.server.toml.title": "%s Server Configuration",
+  "omnislabs.configuration.title": "%s Configuration"
+}
